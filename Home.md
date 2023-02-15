@@ -5,3 +5,8 @@
 
 ***
 
+[Analyseren](https://github.com/JudithJSO/look-and-feel-corporate-identity/wiki/Analyseren)
+[Ontwerpen](https://github.com/JudithJSO/look-and-feel-corporate-identity/wiki/Ontwerpen)
+[Bouwen](https://github.com/JudithJSO/look-and-feel-corporate-identity/wiki/Bouwen)
+[Integreren](https://github.com/JudithJSO/look-and-feel-corporate-identity/wiki/Integreren)
+[Testen](https://github.com/JudithJSO/look-and-feel-corporate-identity/wiki/Testen)
